@@ -2,10 +2,12 @@
 // `image` is the product photo (files live in /public/images).
 // `swatch` and `tone` remain as the fallback tile artwork if an image fails.
 
+const unsplash = (id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=80`;
+
 export const products = [
   {
     id: 'AC-1001',
-    image: '/images/merino-crew-sweater.jpg',
+    image: unsplash('1543334270-305dab05a6ab'),
     sku: 'SWT-MER-OLV',
     name: 'Merino crew sweater',
     price: 128,
@@ -20,7 +22,7 @@ export const products = [
   },
   {
     id: 'AC-1002',
-    image: '/images/canvas-trouser.jpg',
+    image: unsplash('1718862458358-2b1b421aa830'),
     sku: 'TRS-CAN-SND',
     name: 'Wide-leg canvas trouser',
     price: 98,
@@ -34,7 +36,7 @@ export const products = [
   },
   {
     id: 'AC-1003',
-    image: '/images/linen-camp-shirt.jpg',
+    image: unsplash('1713881587420-113c1c43e28a'),
     sku: 'SHT-LIN-CHL',
     name: 'Linen camp shirt',
     price: 84,
@@ -48,7 +50,7 @@ export const products = [
   },
   {
     id: 'AC-1004',
-    image: '/images/poplin-dress.jpg',
+    image: unsplash('1663044022903-caa195cb5b2e'),
     sku: 'DRS-POP-INK',
     name: 'Cotton poplin dress',
     price: 118,
@@ -63,7 +65,7 @@ export const products = [
   },
   {
     id: 'AC-1005',
-    image: '/images/stoneware-mugs.jpg',
+    image: unsplash('1522120573867-e574959f84c8'),
     sku: 'MUG-STN-SET',
     name: 'Stoneware mug, set of two',
     price: 46,
@@ -77,7 +79,7 @@ export const products = [
   },
   {
     id: 'AC-1006',
-    image: '/images/waffle-bath-towel.jpg',
+    image: unsplash('1574421233376-06f2ccf017f7'),
     sku: 'TWL-WAF-CLD',
     name: 'Waffle bath towel',
     price: 38,
@@ -91,7 +93,7 @@ export const products = [
   },
   {
     id: 'AC-1007',
-    image: '/images/leather-card-holder.jpg',
+    image: unsplash('1532033375034-a29004ea9769'),
     sku: 'WAL-LTH-TAN',
     name: 'Leather card holder',
     price: 62,
@@ -105,7 +107,7 @@ export const products = [
   },
   {
     id: 'AC-1008',
-    image: '/images/wool-throw-blanket.jpg',
+    image: unsplash('1637819976869-928427bd7380'),
     sku: 'THR-WOL-RST',
     name: 'Wool throw blanket',
     price: 145,
@@ -120,7 +122,7 @@ export const products = [
   },
   {
     id: 'AC-1009',
-    image: '/images/denim-jacket.jpg',
+    image: unsplash('1594456313204-96b8151f1b88'),
     sku: 'JKT-DNM-IDG',
     name: 'Cropped denim jacket',
     price: 138,
@@ -134,7 +136,7 @@ export const products = [
   },
   {
     id: 'AC-1010',
-    image: '/images/ceramic-bud-vase.jpg',
+    image: unsplash('1652284290186-d7af13064eea'),
     sku: 'VAS-CER-CRM',
     name: 'Ceramic bud vase',
     price: 72,
