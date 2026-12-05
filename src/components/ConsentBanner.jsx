@@ -65,7 +65,7 @@ export default function ConsentBanner() {
         {custom ? (
           <button className="btn ghost" onClick={() => commit(draft)}>Save choices</button>
         ) : (
-          <button className="btn ghost" onClick={() => setCustom(true)}>Customise</button>
+          <button className="btn ghost" onClick={() => setCustom(true)}>Customize</button>
         )}
       </div>
     </aside>
