@@ -37,9 +37,11 @@ export default function Home() {
             <Link className="btn" to={withClickId('/#grid')}>See the ten</Link>
           </div>
           <div className="hero-art" style={{ background: '#e6e4dc' }}>
-            <i style={{ background: '#4a5340', width: '46%', aspectRatio: '1', left: '10%', top: '14%' }} />
-            <i style={{ background: '#9c4a3c', width: '30%', aspectRatio: '1', right: '14%', top: '30%' }} />
-            <i style={{ background: '#26304a', width: '22%', aspectRatio: '1', left: '32%', bottom: '10%' }} />
+            <img
+              src="https://images.unsplash.com/photo-1551807944-e8ff53798d5e?auto=format&fit=crop&w=1200&q=80"
+              alt="Colorful ceramic bowls on a table"
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover' }}
+            />
           </div>
         </section>
 
