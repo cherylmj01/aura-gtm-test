@@ -31,8 +31,8 @@ export default function Home() {
             <h1>Ten things, made properly.</h1>
             <p>
               We stopped adding to the range and started subtracting. What is
-              left is what we would keep for ourselves — knitwear, denim, and a
-              few objects for the house.
+              left is what we would keep for ourselves — plates, mugs, and a
+              few good things for the table.
             </p>
             <Link className="btn" to={withClickId('/#grid')}>See the ten</Link>
           </div>
